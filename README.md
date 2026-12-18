@@ -1,7 +1,10 @@
-# Puran Water GitHub presence
+# Puran Water on GitHub
 
-The [organization profile](profile/README.md) introduces PuranOS, its sizing-to-balance, proposal and BEP workflows, Studio review and current public tools. [PuranOS-public](https://github.com/puran-water/PuranOS-public) carries the detailed public documentation.
+The [organization profile](profile/README.md) shows what Puran Water's AI agent teams deliver and lists the public
+engineering tools. [PuranOS-public](https://github.com/puran-water/PuranOS-public) carries the detailed capability
+notes.
 
-Reviewed editorial sources are maintained with the working monorepo. Public project screenshots require content clearance and retain their review standing. This repository does not grant access to the private implementation or customer records.
+Images come from real work products with identifiers masked. This repository grants no access to the private working
+system or client records.
 
-[Puran Water](https://puranwater.com/)
+[puranwater.com](https://puranwater.com/)
