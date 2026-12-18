@@ -108,7 +108,7 @@ evidence; your agent writes the explanation.
 | [watertap-engine-mcp](https://github.com/puran-water/watertap-engine-mcp) | Steady-state WaterTAP, IDAES and Pyomo flowsheets with solver diagnostics. |
 | [autocad-mcp](https://github.com/puran-water/autocad-mcp) | AutoCAD LT 2024+ automation, full AutoCAD support awaiting its first field run, and a headless DXF backend. Contributions welcome. |
 
-The current public releases date from November 2026. Each README gives the install command, client configuration,
+The engine servers were last updated from PuranOS on December 18, 2026. Each README gives the install command, client configuration,
 known issues and licences.
 
 ## Work with us
