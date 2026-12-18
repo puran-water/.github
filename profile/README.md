@@ -8,7 +8,7 @@ decision.
 
 [Website](https://puranwater.com/) · [Ask us through your agent](https://puranwater.com/#mcp) · [Book a call](https://calendar.app.google/M1jzSdCB51sYiWux6) · [How PuranOS works](https://github.com/puran-water/PuranOS-public)
 
-![A whole biogas plant modelled in 3D from its drawings and records, orbiting](assets/plant-model-orbit.gif)
+![A whole biogas plant modelled in 3D from its drawings and records](assets/plant-model.jpg)
 
 *An operating biogas plant, modelled whole from its drawings and records. The same model carries the plant's
 digital twin.*
@@ -106,7 +106,7 @@ evidence; your agent writes the explanation.
 | [corrosion-engineering-mcp](https://github.com/puran-water/corrosion-engineering-mcp) | Corrosion chemistry and model-specific screening with applicability limits. |
 | [qsdsan-engine-mcp](https://github.com/puran-water/qsdsan-engine-mcp) | Dynamic treatment-process simulation with numerical time series. |
 | [watertap-engine-mcp](https://github.com/puran-water/watertap-engine-mcp) | Steady-state WaterTAP, IDAES and Pyomo flowsheets with solver diagnostics. |
-| [autocad-mcp](https://github.com/puran-water/autocad-mcp) | AutoCAD and AutoCAD LT automation, plus a headless DXF backend. Contributions welcome. |
+| [autocad-mcp](https://github.com/puran-water/autocad-mcp) | AutoCAD LT 2024+ automation, full AutoCAD support awaiting its first field run, and a headless DXF backend. Contributions welcome. |
 
 The current public releases date from November 2026. Each README gives the install command, client configuration,
 known issues and licences.
