@@ -2,9 +2,13 @@
 
 **Deeper engineering, delivered faster.**
 
-Puran Water engineers industrial water, wastewater and waste-to-value plants. Teams of specialist AI agents do the
-work across the asset's life: development, engineering, procurement and operations. A licensed engineer makes every
-decision.
+Puran Water engineers industrial water, wastewater and waste-to-value plants. Its founder is a builder, owner and
+operator of plants first: co-owner of an EPC company, and part-owner and Technical Head of a developer that runs a
+biogas plant.
+
+The agent teams described here began as the tools that work called for, and continue to be iterated on it: bids to
+price, equipment to buy, a plant to keep running. They now cover development, engineering, procurement and operations.
+A licensed engineer makes every decision.
 
 [Website](https://puranwater.com/) · [Ask us through your agent](https://puranwater.com/#mcp) · [Book a call](https://calendar.app.google/M1jzSdCB51sYiWux6) · [How PuranOS works](https://github.com/puran-water/PuranOS-public)
 
@@ -35,7 +39,8 @@ list and a calculation sheet. Identifiers masked.*
 
 Agents fit the plant to its site, lay out equipment and piping, and build a browser-viewable 3D model in which every
 item is sized from the vendor submittal on record. Civil agents study stormwater from terrain data and design
-drainage, grading and plant roads. Structural agents design liquid-retaining concrete tanks.
+drainage, grading and plant roads. Structural agents draft liquid-retaining concrete tank designs; those checks are
+being requalified.
 
 ![A site plan, a 3D model of a water reuse plant and a cutaway of a containerised pilot plant](assets/layout-to-3d.jpg)
 
@@ -50,8 +55,8 @@ toolchains and a soft PLC before anyone touches a live controller.
 
 ### A calibrated twin of the operating plant
 
-A live twin of an operating biomethane plant reads its plant data every ten minutes. It flags abnormal conditions,
-diagnoses their likely causes and writes the operating reports. Operators ask what-if questions across every lever
+A live twin reads an operating biomethane plant's data every ten minutes. The plant is run by the developer our
+founder part-owns. The twin flags abnormal conditions, diagnoses their likely causes and writes the operating reports. Operators ask what-if questions across every lever
 within the plant's limits. Agents trace losses to their physical cause and confirm the finding with a field trial.
 
 ![The twin's model of a two-stage gas membrane upgrading train, with its explanation of each stage](assets/twin-membranes.jpg)
@@ -86,8 +91,8 @@ we specify.
 ## How the work compounds
 
 Every owner decision becomes a house rule enforced in shared code, so the next project inherits it. A second model
-from a different vendor reviews every change before it lands. A defect found on one project is fixed for all of them,
-and a pinned project adopts the fix deliberately.
+from a different vendor reviews engineering changes before they land. A defect found on one project is fixed for all of
+them, and a pinned project adopts the fix deliberately.
 
 [![A frame from our film: ten layers of a calibrated biogas upgrading model, from the as-built drawing to the next train's sizing](assets/film-calibrate.jpg)](https://puranwater.com/)
 
