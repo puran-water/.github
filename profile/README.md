@@ -2,13 +2,11 @@
 
 **Deeper engineering, delivered faster.**
 
-Puran Water engineers industrial water, wastewater and waste-to-value plants. Its founder is a builder, owner and
-operator of plants first: co-owner of an EPC company, and part-owner and Technical Head of a developer that runs a
-biogas plant.
+Puran Water's founder is a builder, owner and operator of industrial wastewater and waste-to-value plants first. Puran
+Water began, and continues to be iterated, as the agentic tools that work called for.
 
-The agent teams described here began as the tools that work called for, and continue to be iterated on it: bids to
-price, equipment to buy, a plant to keep running. They now cover development, engineering, procurement and operations.
-A licensed engineer makes every decision.
+Teams of specialist AI agents now engineer these plants across the asset's life: development, engineering, procurement
+and operations. A licensed engineer makes every decision.
 
 [Website](https://puranwater.com/) · [Ask us through your agent](https://puranwater.com/#mcp) · [Book a call](https://calendar.app.google/M1jzSdCB51sYiWux6) · [How PuranOS works](https://github.com/puran-water/PuranOS-public)
 
