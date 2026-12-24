@@ -33,6 +33,11 @@ the values you supplied and from open questions.
 *Sheets from real packages: a coordinated P&ID set, a block flow diagram, a process datasheet, a stream table, a line
 list and a calculation sheet. Identifiers masked.*
 
+![A hydraulic profile of a water reuse plant: tanks, water levels, pumps and the energy line through a membrane bioreactor and reverse osmosis](assets/hydraulic-profile.png)
+
+*A hydraulic profile drawn from the plant's levels and pumped lines: water levels in blue, the energy line in red. A
+review drawing; levels marked P are proposed.*
+
 ### The plant on its site, in 3D
 
 Agents fit the plant to its site, lay out equipment and piping, and build a browser-viewable 3D model in which every
@@ -43,6 +48,12 @@ being requalified.
 ![A site plan, a 3D model of a water reuse plant and a cutaway of a containerised pilot plant](assets/layout-to-3d.jpg)
 
 *From a site plan to 3D: a water reuse plant and a containerised pilot plant. Review models, not issued designs.*
+
+![A 3D model of a gas compression bay with its compressor, coolers, filters, vessels and routed piping](assets/gas-bay-model.jpg)
+
+*One bay of a biogas plant expansion, modelled before it is built: low-pressure gas in blue, high-pressure gas in
+orange, each line routed from the P&ID. The existing plant and the membrane rack are left out. A review model, not an
+issued design.*
 
 ### The control system, from one basis
 
@@ -79,8 +90,13 @@ the plant.
 
 Agents review a tender and return a go or no-go recommendation with pre-bid queries. They review another engineer's
 design against its basis. They can turn an issued package into a construction schedule with Monte Carlo finish dates
-built on real vendor lead times, and into ranked RFQ packages. They build interactive explainers for the equipment
-we specify.
+built on real vendor lead times, and into ranked RFQ packages.
+
+![Two charts of simulated finish dates: a histogram by week and the chance of finishing by each month](assets/finish-dates.png)
+
+*A finish date as a range, not a promise: 5,000 simulated schedules for one plant, in months after notice to proceed.*
+
+They build interactive explainers for the equipment we specify.
 
 ![An interactive explainer for an agitated thin-film dryer, showing the liquor turning to powder down the heated wall](assets/explainer-dryer.jpg)
 
